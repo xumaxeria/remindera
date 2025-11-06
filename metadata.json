@@ -1,0 +1,5 @@
+{
+  "name": "Aplicación de Recordatorios con IA",
+  "description": "Una aplicación completa para crear, gestionar y organizar recordatorios, con una función inteligente impulsada por Gemini para crear recordatorios a partir de texto en lenguaje natural.",
+  "requestFramePermissions": []
+}
